@@ -17,7 +17,7 @@ function useFetch(url) {
                 });
 
                 if(!response.ok) {
-                    throw new Error("Somethong went wrong")
+                    throw new Error("Something went wrong")
                 }
 
                 const result = await response.json();
